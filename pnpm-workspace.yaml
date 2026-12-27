@@ -10,7 +10,7 @@ overrides:
   # Exact versions on purpose, not a >= range, so a routine lockfile
   # refresh can't silently pull in an unreviewed future major.
   mysql2: "3.24.6"
-  deepmerge-ts: "8.0.2"
+  deepmerge-ts: "8.0.3"
   # Transitive dev tool dependencies with open advisories. vitest accepts any
   # vite from 6 to 8, so pnpm kept the older 8.2.2. eslint tooling takes
   # minimatch 10, and the fix is in 11. Exact versions on purpose, like above.
