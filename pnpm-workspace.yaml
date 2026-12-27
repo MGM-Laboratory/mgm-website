@@ -20,7 +20,7 @@ overrides:
   # does, so the fix for the advisory of effect cannot come from a 7.x
   # update. Exact version on purpose, like above. Remove it once prisma
   # pins a patched effect or stops using it.
-  effect: "3.22.1"
+  effect: "3.22.6"
 allowBuilds:
   "@prisma/engines": true
   "@scarf/scarf": false
